@@ -1,0 +1,50 @@
+{
+  "enemies": [
+    {
+      "id": "heretic_scout",
+      "name": "Heretic Scout",
+      "max_hp": 42.0,
+      "speed": 120.0,
+      "reward": 6,
+      "era_id": "faith",
+      "tags": [
+        "fast"
+      ],
+      "visual": {
+        "color": "#7bdff2",
+        "scale": 1.0
+      }
+    },
+    {
+      "id": "shield_cruiser",
+      "name": "Shield Cruiser",
+      "max_hp": 115.0,
+      "speed": 70.0,
+      "reward": 12,
+      "era_id": "faith",
+      "tags": [
+        "armored"
+      ],
+      "visual": {
+        "color": "#f4d35e",
+        "scale": 1.18
+      }
+    },
+    {
+      "id": "void_priest",
+      "name": "Void Priest",
+      "max_hp": 96.0,
+      "speed": 88.0,
+      "reward": 15,
+      "era_id": "faith",
+      "tags": [
+        "support",
+        "elite"
+      ],
+      "visual": {
+        "color": "#db82f0",
+        "scale": 1.08
+      }
+    }
+  ]
+}

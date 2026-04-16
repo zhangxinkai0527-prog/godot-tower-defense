@@ -1,0 +1,15 @@
+.godot/
+
+# Godot editor and export artifacts
+*.translation
+export_presets.cfg
+
+# Mono / C# build artifacts
+.mono/
+bin/
+obj/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini

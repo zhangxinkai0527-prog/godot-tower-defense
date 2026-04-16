@@ -1,0 +1,53 @@
+{
+  "current_era": "faith",
+  "eras": [
+    {
+      "id": "faith",
+      "name": "Faith Era",
+      "tower_pool": [
+        "oracle_tower",
+        "censer_array",
+        "judgment_lattice",
+        "ascension_spire",
+        "choir_beacon"
+      ],
+      "enemy_pool": [
+        "heretic_scout",
+        "shield_cruiser",
+        "void_priest"
+      ],
+      "ui_theme": {
+        "primary": "#132238",
+        "accent": "#f4d35e",
+        "text": "#f8f9fa",
+        "panel": "#132238dd"
+      },
+      "world_theme": {
+        "battlefield": "#0d1b2a",
+        "border": "#7bdff299",
+        "ring": "#f4d35e33",
+        "core": "#ff5a5f",
+        "halo": "#f4d35ecc"
+      }
+    },
+    {
+      "id": "trade",
+      "name": "Trade Era",
+      "tower_pool": [],
+      "enemy_pool": [],
+      "ui_theme": {
+        "primary": "#1b263b",
+        "accent": "#7bdff2",
+        "text": "#f8f9fa",
+        "panel": "#16324fdd"
+      },
+      "world_theme": {
+        "battlefield": "#102a43",
+        "border": "#5ad1a499",
+        "ring": "#7bdff244",
+        "core": "#5ad1a4",
+        "halo": "#7bdff2cc"
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "towers": [
+    {
+      "id": "oracle_tower",
+      "name": "Oracle Tower",
+      "description": "Focused single-target fire for reliable frontline damage.",
+      "icon_path": "",
+      "cost": 40,
+      "range": 234.0,
+      "damage": 16.0,
+      "attack_speed": 1.2,
+      "targeting": "first",
+      "tower_kind": "single",
+      "era_id": "faith",
+      "effect_tags": [
+        "single_target"
+      ],
+      "visual": {
+        "body_color": "#f4d35e",
+        "range_color": "#f4d35e40",
+        "scale": 1.0
+      }
+    },
+    {
+      "id": "censer_array",
+      "name": "Censer Array",
+      "description": "Damages every enemy inside its full sacred range on each pulse.",
+      "icon_path": "",
+      "cost": 55,
+      "range": 215.0,
+      "damage": 12.0,
+      "attack_speed": 0.8,
+      "targeting": "first",
+      "tower_kind": "aoe",
+      "splash_radius": 90.0,
+      "era_id": "faith",
+      "effect_tags": [
+        "aoe"
+      ],
+      "visual": {
+        "body_color": "#ff8c69",
+        "range_color": "#ff8c6940",
+        "scale": 1.05
+      }
+    },
+    {
+      "id": "judgment_lattice",
+      "name": "Judgment Lattice",
+      "description": "Arc lightning chains through multiple invaders.",
+      "icon_path": "",
+      "cost": 65,
+      "range": 254.0,
+      "damage": 11.0,
+      "attack_speed": 1.0,
+      "targeting": "first",
+      "tower_kind": "chain",
+      "chain_count": 3,
+      "chain_range": 120.0,
+      "chain_falloff": 0.8,
+      "era_id": "faith",
+      "effect_tags": [
+        "chain"
+      ],
+      "visual": {
+        "body_color": "#7bdff2",
+        "range_color": "#7bdff240",
+        "scale": 1.08
+      }
+    },
+    {
+      "id": "ascension_spire",
+      "name": "Ascension Spire",
+      "description": "Grows stronger whenever it lands a killing blow.",
+      "icon_path": "",
+      "cost": 70,
+      "range": 247.0,
+      "damage": 14.0,
+      "attack_speed": 0.9,
+      "targeting": "first",
+      "tower_kind": "growth",
+      "growth_per_kill": 1.5,
+      "era_id": "faith",
+      "effect_tags": [
+        "growth"
+      ],
+      "visual": {
+        "body_color": "#db82f0",
+        "range_color": "#db82f040",
+        "scale": 1.1
+      }
+    },
+    {
+      "id": "choir_beacon",
+      "name": "Choir Beacon",
+      "description": "Empowers nearby towers with sacred attack speed and damage.",
+      "icon_path": "",
+      "cost": 80,
+      "range": 0.0,
+      "damage": 0.0,
+      "attack_speed": 0.0,
+      "targeting": "first",
+      "tower_kind": "buff",
+      "aura_radius": 286.0,
+      "buff_attack_multiplier": 1.3,
+      "buff_speed_multiplier": 1.2,
+      "era_id": "faith",
+      "effect_tags": [
+        "buff"
+      ],
+      "visual": {
+        "body_color": "#5ad1a4",
+        "range_color": "#5ad1a440",
+        "scale": 1.15
+      }
+    }
+  ]
+}

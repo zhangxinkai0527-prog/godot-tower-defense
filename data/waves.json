@@ -1,0 +1,140 @@
+{
+  "waves": [
+    {
+      "id": "wave_1",
+      "start_delay": 1.6,
+      "interval": 1.15,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 3 }
+      ]
+    },
+    {
+      "id": "wave_2",
+      "start_delay": 1.8,
+      "interval": 1.1,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 4 }
+      ]
+    },
+    {
+      "id": "wave_3",
+      "start_delay": 2.0,
+      "interval": 1.05,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 5 }
+      ]
+    },
+    {
+      "id": "wave_4",
+      "start_delay": 2.0,
+      "interval": 1.0,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 6 }
+      ]
+    },
+    {
+      "id": "wave_5",
+      "start_delay": 2.2,
+      "interval": 0.98,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 6 },
+        { "enemy_id": "shield_cruiser", "count": 1 }
+      ]
+    },
+    {
+      "id": "wave_6",
+      "start_delay": 2.2,
+      "interval": 0.96,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 7 },
+        { "enemy_id": "shield_cruiser", "count": 2 }
+      ]
+    },
+    {
+      "id": "wave_7",
+      "start_delay": 2.4,
+      "interval": 0.92,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 8 },
+        { "enemy_id": "shield_cruiser", "count": 2 }
+      ]
+    },
+    {
+      "id": "wave_8",
+      "start_delay": 2.4,
+      "interval": 0.9,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 8 },
+        { "enemy_id": "shield_cruiser", "count": 3 }
+      ]
+    },
+    {
+      "id": "wave_9",
+      "start_delay": 2.6,
+      "interval": 0.88,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 9 },
+        { "enemy_id": "shield_cruiser", "count": 3 }
+      ]
+    },
+    {
+      "id": "wave_10",
+      "start_delay": 2.8,
+      "interval": 0.84,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 10 },
+        { "enemy_id": "shield_cruiser", "count": 4 }
+      ]
+    },
+    {
+      "id": "wave_11",
+      "start_delay": 2.8,
+      "interval": 0.82,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 10 },
+        { "enemy_id": "shield_cruiser", "count": 4 },
+        { "enemy_id": "void_priest", "count": 1 }
+      ]
+    },
+    {
+      "id": "wave_12",
+      "start_delay": 3.0,
+      "interval": 0.8,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 11 },
+        { "enemy_id": "shield_cruiser", "count": 5 },
+        { "enemy_id": "void_priest", "count": 1 }
+      ]
+    },
+    {
+      "id": "wave_13",
+      "start_delay": 3.0,
+      "interval": 0.76,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 12 },
+        { "enemy_id": "shield_cruiser", "count": 5 },
+        { "enemy_id": "void_priest", "count": 2 }
+      ]
+    },
+    {
+      "id": "wave_14",
+      "start_delay": 3.2,
+      "interval": 0.72,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 12 },
+        { "enemy_id": "shield_cruiser", "count": 6 },
+        { "enemy_id": "void_priest", "count": 2 }
+      ]
+    },
+    {
+      "id": "wave_15",
+      "start_delay": 3.4,
+      "interval": 0.68,
+      "entries": [
+        { "enemy_id": "heretic_scout", "count": 14 },
+        { "enemy_id": "shield_cruiser", "count": 6 },
+        { "enemy_id": "void_priest", "count": 3 }
+      ]
+    }
+  ]
+}
